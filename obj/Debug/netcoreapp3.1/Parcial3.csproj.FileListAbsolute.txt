@@ -1,0 +1,16 @@
+C:\Users\tenoc\OneDrive - Benemérita Universidad Autónoma de Puebla\Semestre 4\Estructuras de Datos\Parcial3\Parcial3\bin\Debug\netcoreapp3.1\Parcial3.exe
+C:\Users\tenoc\OneDrive - Benemérita Universidad Autónoma de Puebla\Semestre 4\Estructuras de Datos\Parcial3\Parcial3\bin\Debug\netcoreapp3.1\Parcial3.deps.json
+C:\Users\tenoc\OneDrive - Benemérita Universidad Autónoma de Puebla\Semestre 4\Estructuras de Datos\Parcial3\Parcial3\bin\Debug\netcoreapp3.1\Parcial3.runtimeconfig.json
+C:\Users\tenoc\OneDrive - Benemérita Universidad Autónoma de Puebla\Semestre 4\Estructuras de Datos\Parcial3\Parcial3\bin\Debug\netcoreapp3.1\Parcial3.runtimeconfig.dev.json
+C:\Users\tenoc\OneDrive - Benemérita Universidad Autónoma de Puebla\Semestre 4\Estructuras de Datos\Parcial3\Parcial3\bin\Debug\netcoreapp3.1\Parcial3.dll
+C:\Users\tenoc\OneDrive - Benemérita Universidad Autónoma de Puebla\Semestre 4\Estructuras de Datos\Parcial3\Parcial3\bin\Debug\netcoreapp3.1\Parcial3.pdb
+C:\Users\tenoc\OneDrive - Benemérita Universidad Autónoma de Puebla\Semestre 4\Estructuras de Datos\Parcial3\Parcial3\obj\Debug\netcoreapp3.1\Parcial3.csproj.AssemblyReference.cache
+C:\Users\tenoc\OneDrive - Benemérita Universidad Autónoma de Puebla\Semestre 4\Estructuras de Datos\Parcial3\Parcial3\obj\Debug\netcoreapp3.1\Parcial3.Form1.resources
+C:\Users\tenoc\OneDrive - Benemérita Universidad Autónoma de Puebla\Semestre 4\Estructuras de Datos\Parcial3\Parcial3\obj\Debug\netcoreapp3.1\Parcial3.csproj.GenerateResource.cache
+C:\Users\tenoc\OneDrive - Benemérita Universidad Autónoma de Puebla\Semestre 4\Estructuras de Datos\Parcial3\Parcial3\obj\Debug\netcoreapp3.1\Parcial3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tenoc\OneDrive - Benemérita Universidad Autónoma de Puebla\Semestre 4\Estructuras de Datos\Parcial3\Parcial3\obj\Debug\netcoreapp3.1\Parcial3.AssemblyInfoInputs.cache
+C:\Users\tenoc\OneDrive - Benemérita Universidad Autónoma de Puebla\Semestre 4\Estructuras de Datos\Parcial3\Parcial3\obj\Debug\netcoreapp3.1\Parcial3.AssemblyInfo.cs
+C:\Users\tenoc\OneDrive - Benemérita Universidad Autónoma de Puebla\Semestre 4\Estructuras de Datos\Parcial3\Parcial3\obj\Debug\netcoreapp3.1\Parcial3.csproj.CoreCompileInputs.cache
+C:\Users\tenoc\OneDrive - Benemérita Universidad Autónoma de Puebla\Semestre 4\Estructuras de Datos\Parcial3\Parcial3\obj\Debug\netcoreapp3.1\Parcial3.dll
+C:\Users\tenoc\OneDrive - Benemérita Universidad Autónoma de Puebla\Semestre 4\Estructuras de Datos\Parcial3\Parcial3\obj\Debug\netcoreapp3.1\Parcial3.pdb
+C:\Users\tenoc\OneDrive - Benemérita Universidad Autónoma de Puebla\Semestre 4\Estructuras de Datos\Parcial3\Parcial3\obj\Debug\netcoreapp3.1\Parcial3.genruntimeconfig.cache
